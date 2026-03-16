@@ -1,0 +1,14 @@
+[project]
+name = "sqlmap-lite"
+version = "0.1.0"
+description = "Single-file, MySQL-focused SQLi helper for simple authorized tests"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "requests>=2.32.0",
+  "python-dotenv>=1.0.1",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
